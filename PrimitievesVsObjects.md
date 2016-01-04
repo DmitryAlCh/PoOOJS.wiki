@@ -1,9 +1,9 @@
 Primitieves:
-`var color1="red";
-var color2=color1;
-color1="blue"
-console.log(color1,color2);
-blue red` //takes value only when created;
+`var color1="red";`
+`var color2=color1;`
+`color1="blue"`
+`console.log(color1,color2);`
+`blue red` //takes value only when created;
 
 Objects:
 `var obj1={name:"luke"};
