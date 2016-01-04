@@ -17,4 +17,4 @@ Objects:<br>
 `obj1;`<br>
 `Object {name: "skywalker"}`<br>
 `obj2;`<br>
-`Object {name: "skywalker"}` // keeps track always from creation<br>
+`Object {name: "skywalker"}` // keeps track always from creation<br>Also true for new object method, all objects will share
