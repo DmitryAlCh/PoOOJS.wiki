@@ -1,5 +1,5 @@
 Primitieves:
-`var color1="red";`
+`var color1="red";`<br>
 `var color2=color1;`
 `color1="blue"`
 `console.log(color1,color2);`
