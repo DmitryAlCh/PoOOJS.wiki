@@ -6,7 +6,7 @@ Functions behave as objects<br>
 `sayHallo();`// Hallo! <br>
 `sayHallo2();`// Hallo!<br>
 
-Now we change first finction body:<br>
+Now we change first function body:<br>
 `function sayHallo(){`<br>
 `	console.log("Good bye");`<br>
 `}`<br>
