@@ -4,7 +4,7 @@
 `};`<br>
 //[object Object] {name:"Nichola"}<br>
 
-####Or on tye fly:<br>
+####Or on the fly:<br>
 `person1.age=11;`<br>
 `person1["weight"]=30;` we can use a variable in [] brackets<br>
 //[object Object] {age:11, name:"Nichola", weight: 30}<br>
