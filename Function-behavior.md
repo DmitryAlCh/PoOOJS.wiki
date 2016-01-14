@@ -1,14 +1,16 @@
-Functions behave as objects<br>
-`function sayHallo(){`<br>
-`	console.log("Hallo!");`<br>
-`}`<br>
-`var sayHallo2=sayHallo;`<br>
-`sayHallo();`// Hallo! <br>
-`sayHallo2();`// Hallo!<br>
+####Functions behave as objects
+    function sayHallo(){
+	console.log("Hallo!");
+    }
+    var sayHallo2=sayHallo;
+    sayHallo();`// Hallo! 
+    sayHallo2();`// Hallo!
 
-Now we change first function body:<br>
-`function sayHallo(){`<br>
-`	console.log("Good bye");`<br>
-`}`<br>
-`sayHallo();`// Good bye <br>
-`sayHallo2();`// Good bye<br>
+####Now we change first function body:
+    function sayHallo(){
+	console.log("Good bye");
+    }
+    sayHallo();// Good bye 
+    sayHallo2();// Good bye
+**functions are references to something, reference is updated at change.**<br>
+**so both functions give same result**
