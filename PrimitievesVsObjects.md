@@ -1,20 +1,22 @@
 ####Primitieves:
-`var color1="red";`<br>
-`var color2=color1;`<br>
-`color1="blue"`<br>
-`console.log(color1,color2);`<br>
-`blue red` //takes value only when created;
+    var color1="red";
+    var color2=color1;
+    color1="blue"
+    console.log(color1,color2);
+    blue red 
+**//takes value only when created;**
 
 ####Objects:
-`var obj1={name:"luke"};`<br>
-`undefined`<br>
-`var obj2=obj1;`<br>
-`undefined`<br>
-`obj2;`<br>
-`Object {name: "luke"}`<br>
-`obj1.name="skywalker";`<br>
-`"skywalker"`<br>
-`obj1;`<br>
-`Object {name: "skywalker"}`<br>
-`obj2;`<br>
-`Object {name: "skywalker"}` // **keeps track always from creation<br>Also true for new object methods, all objects will share**
+    var obj1={name:"luke"};
+    undefined
+    var obj2=obj1;
+    undefined
+    obj2;
+    Object {name: "luke"}
+    obj1.name="skywalker";
+    "skywalker"
+    obj1;
+    Object {name: "skywalker"}
+    obj2;
+    Object {name: "skywalker"}` //
+**keeps track always from creation<br>Also true for new object methods, all objects will share**
