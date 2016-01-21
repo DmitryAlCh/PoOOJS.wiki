@@ -24,4 +24,6 @@ we use **for**(any variable **in** Object){}<br>
     console.log(Object.keys(human)); //Object.keys() sees only enumerable properties.
     //0
 
+####We can set property to non-configurable, we can't change it after back<br> `Object.defineProperty(onjectName,property,{conigurable:false});`
+
 
