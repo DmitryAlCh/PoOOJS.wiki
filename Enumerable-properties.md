@@ -16,4 +16,10 @@ we use **for**(any variable **in** Object){}<br>
 //Name: thirdProperty<br>
 //Value: 22000000<br>
 
+####We can configure if property is an enumerable,<br> `Object.defineProperty(objectName,property,{enumerable:false});`
+    var human={name:"Ashley"};
+    Object.defineProperty(human,"name",{enumerable:false});
+    console.log(human.propertyIsEnumerable("name"));
+    //false
+
 
