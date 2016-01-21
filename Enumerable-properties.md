@@ -21,5 +21,7 @@ we use **for**(any variable **in** Object){}<br>
     Object.defineProperty(human,"name",{enumerable:false});
     console.log(human.propertyIsEnumerable("name"));
     //false
+    console.log(Object.keys(human)); //Object.keys() sees only enumerable properties.
+    //0
 
 
